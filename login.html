@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Desi Cart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="login">
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">UB</span>
+        <span class="brand-copy">
+          <strong>Desi Cart</strong>
+          <small>India-inspired daily shopping</small>
+        </span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="register.html">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-layout">
+    <section class="auth-panel auth-intro">
+      <p class="eyebrow">Welcome Back</p>
+      <h1>Log in to continue building your cart.</h1>
+      <p>Use the account you created on the registration page. This demo stores users in your browser for a smooth front-end workflow.</p>
+      <div class="testimonial card">
+        <p>"A simple Indian storefront flow with enough realism to demo authentication, browsing, and cart management."</p>
+        <span>Front-end showcase</span>
+      </div>
+    </section>
+
+    <section class="auth-panel auth-form-shell">
+      <form class="auth-form card" id="loginForm">
+        <div class="section-heading">
+          <p class="eyebrow">Login</p>
+          <h2>Access your account</h2>
+        </div>
+
+        <label for="loginEmail">Email Address</label>
+        <input id="loginEmail" name="email" type="email" placeholder="alex@example.com" required>
+
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" name="password" type="password" placeholder="Enter your password" required>
+
+        <button type="submit" class="btn btn-primary btn-block">Login</button>
+        <p class="form-message" id="loginMessage"></p>
+        <p class="auth-switch">Need an account? <a href="register.html">Create one</a>.</p>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

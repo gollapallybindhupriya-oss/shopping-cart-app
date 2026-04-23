@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Desi Cart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="register">
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">UB</span>
+        <span class="brand-copy">
+          <strong>Desi Cart</strong>
+          <small>India-inspired daily shopping</small>
+        </span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-layout">
+    <section class="auth-panel auth-intro">
+      <p class="eyebrow">Create Account</p>
+      <h1>Join Desi Cart and keep your favourite Indian picks in one place.</h1>
+      <p>Register with your name, email, and password to unlock the catalog and cart experience.</p>
+      <ul class="feature-list">
+        <li>Simple local authentication flow</li>
+        <li>Responsive design for phone, tablet, and desktop</li>
+        <li>Persistent shopping cart saved in your browser</li>
+      </ul>
+    </section>
+
+    <section class="auth-panel auth-form-shell">
+      <form class="auth-form card" id="registerForm">
+        <div class="section-heading">
+          <p class="eyebrow">Registration</p>
+          <h2>Start shopping</h2>
+        </div>
+
+        <label for="registerName">Full Name</label>
+        <input id="registerName" name="name" type="text" placeholder="Alex Morgan" required>
+
+        <label for="registerEmail">Email Address</label>
+        <input id="registerEmail" name="email" type="email" placeholder="alex@example.com" required>
+
+        <label for="registerPassword">Password</label>
+        <input id="registerPassword" name="password" type="password" placeholder="Create a password" minlength="6" required>
+
+        <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+        <p class="form-message" id="registerMessage"></p>
+        <p class="auth-switch">Already registered? <a href="login.html">Log in here</a>.</p>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
